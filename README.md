@@ -23,17 +23,20 @@ Six 18x24 posters by [Runpoint](https://runpoint.ai). Four also move, as slow se
 ## Play or change one
 
 ```bash
-python3 -m http.server 8000
+python3 -m http.server 8000 --bind 127.0.0.1
 # open http://localhost:8000/posters.html?p=rewire
 # or track, nest, field, marble, town
 
-uv run --with playwright python render.py all          # remake everything
-uv run --with playwright python render.py all rewire   # remake one
-uv run --with playwright python render.py sheet preview.jpg
+uv run --with playwright==1.66.1 python render.py all          # remake everything
+uv run --with playwright==1.66.1 python render.py all rewire   # remake one
+uv run --with playwright==1.66.1 python render.py sheet preview.jpg
 ```
 
 The Runpoint brand guide says no looping motion. That rule is for web pages; keep these loops to calls and screens.
 
-## Fonts and logo
+## License
 
-Newsreader and Geist Mono are used under the SIL Open Font License, included in `fonts/`. The Runpoint name and logo belong to Runpoint Partners.
+- **Code** (`posters.html`, `render.py`): [MIT](LICENSE).
+- **Artwork** (`out/`, `photos/`, `preview.jpg`): [CC BY 4.0](LICENSE-ART). Credit "Runpoint Partners" and link to this repo.
+- **Fonts** (`fonts/`): Newsreader and Geist Mono, under the SIL Open Font License included there.
+- **Runpoint name and logo** (`brand/`, and where they appear in the posters): not covered by these licenses. You can share the posters as they are, but take the logo off anything you change or make your own.

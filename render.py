@@ -1,4 +1,4 @@
-"""render.py sheet out.jpg | render.py all : stills (print and screen) and seamless loops into out/.  uv run --with playwright python render.py ..."""
+"""render.py sheet out.jpg | render.py all : stills (print and screen) and seamless loops into out/.  uv run --with playwright==1.66.1 python render.py ..."""
 import sys, base64, subprocess, functools, http.server, threading, pathlib
 from concurrent.futures import ThreadPoolExecutor
 from playwright.sync_api import sync_playwright

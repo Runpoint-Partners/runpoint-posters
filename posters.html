@@ -86,5 +86,5 @@ let cv;async function frame(p,t,px){await ready;if(!cv||cv.width!==px){cv=Object
 async function jpeg(p,t,px,q=.96){return(await frame(p,t,px)).toDataURL('image/jpeg',q).split(',')[1]}
 async function png(p,t,px){return(await frame(p,t,px)).toDataURL('image/png').split(',')[1]}
 // Opened in a browser: ?p=rewire plays one poster.
-const p0=new URLSearchParams(location.search).get('p');if(p0&&!navigator.webdriver){const s=posters[p0].secs*1000;(function go(n){frame(p0,s?n%s/s:0,900).then(()=>s&&requestAnimationFrame(go))})(0)}
+const p0=new URLSearchParams(location.search).get('p');if(Object.hasOwn(posters,p0)&&!navigator.webdriver){const s=posters[p0].secs*1000;(function go(n){frame(p0,s?n%s/s:0,900).then(()=>s&&requestAnimationFrame(go))})(0)}
 </script>
